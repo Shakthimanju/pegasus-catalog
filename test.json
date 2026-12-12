@@ -1,0 +1,126 @@
+{
+  "packages": [
+    {
+      "titleId": "CUSA45390",
+      "title": "House PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/house-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/house-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA50616",
+      "title": "ASTROSMASH PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/astrosmash-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/astrosmash-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA18599",
+      "title": "Epic Dumpster Bear 2 He Who Bears Wins PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/epic-dumpster-bear-2-he-who-bears-wins-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/epic-dumpster-bear-2-he-who-bears-wins-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA02892",
+      "title": "Action Henk PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/action-henk-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/action-henk-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA55114",
+      "title": "House 2 PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/house-2-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/house-2-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA29680",
+      "title": "Hobo Tough Life PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/hobo-tough-life-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/hobo-tough-life-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA09274",
+      "title": "PixelJunk VR Dead Hungry PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/pixeljunk-vr-dead-hungry-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/pixeljunk-vr-dead-hungry-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA09049",
+      "title": "LUNAR STONE ORIGIN OF BLOOD PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/lunar-stone-origin-of-blood-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/lunar-stone-origin-of-blood-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA18253",
+      "title": "Ground Zero Texas Nuclear Edition PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/ground-zero-texas-nuclear-edition-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/ground-zero-texas-nuclear-edition-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    },
+    {
+      "titleId": "CUSA58969",
+      "title": "Croc 2 Kingdom of the Gobbos PS4",
+      "category": "game",
+      "downloadSource": "https://www.superpsx.com/croc-2-kingdom-of-the-gobbos-ps4-fpkg/",
+      "downloadLinks": [
+        {
+          "url": "https://www.superpsx.com/croc-2-kingdom-of-the-gobbos-ps4-fpkg/",
+          "name": "SuperPSX listing"
+        }
+      ]
+    }
+  ],
+  "version": 1,
+  "name": "SuperPSX PS4"
+}
